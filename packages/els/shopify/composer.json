@@ -1,0 +1,17 @@
+{
+  "name":"els/shopify",
+  "description": "Shopify client",
+  "license": "proprietary",
+  "require": {
+    "php": ">=7.0",
+    "guzzlehttp/guzzle": "~6.3"
+  },
+  "require-dev": {
+    "illuminate/http": "~5.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "Els\\Shopify\\": "src/"
+    }
+  }
+}

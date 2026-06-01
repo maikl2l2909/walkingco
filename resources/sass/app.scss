@@ -1,0 +1,1716 @@
+// Fonts
+@import url('https://fonts.googleapis.com/css?family=Nunito');
+@import '~@shopify/polaris/styles.css';
+@import '~react-big-calendar/lib/sass/styles';
+
+.Polaris-Page {
+  max-width: none!important;
+}
+.wrapper-link {
+  text-decoration: none;
+  color: black;
+}
+.wrapper-link:hover {
+  text-decoration: none;
+  color: black;
+}
+.wrapper-link:visited {
+  color: black;
+}
+.product-box {
+  .Polaris-Card {
+    overflow-x: scroll !important;
+  }
+  .Polaris-ResourceList {
+    width: max-content;
+  }
+  .Polaris-ResourceList__ItemWrapper {
+    overflow: visible !important;
+    max-width: none;
+  //  border-top: 0.1rem solid #dfe3e8 !important;
+  }
+  .Polaris-ResourceItem--selectable {
+    margin-right: -4rem;
+  }
+}
+
+.product-wrapper {
+  .icons-warning-block {
+    margin-right: 5px;
+    margin-left: -10px;
+    min-width: 50px;
+    width: 50px;
+  }
+  position: relative;
+  display: flex;
+  align-items: center;
+  i {
+    margin: 3px;
+  }
+  div {
+    text-align: center;
+  }
+  .product-company_id {
+    min-width: 30px;
+    margin-right: 5px;
+  }
+  .product-clsvenstyclr {
+    min-width: 150px;
+    width: 150px;
+    margin-right: 5px;
+  }
+  .product-clsvenstyclr-heading,
+  .product-name-heading,
+  .product-on-sale-heading,
+  .product-on-brand-heading,
+  .product-on-department-heading,
+  .product-on-class-heading,
+  .product-on-color-heading,
+  .product-on-qty-heading,
+  .product-on-isr-heading,
+  .product-on-price-heading,
+  .product-on-eligible-heading,
+  .product-on-pushdata-heading
+  {
+    font-weight: 600;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .product-clsvenstyclr,
+  .product-name,
+  .product-on-sale,
+  .product-on-brand,
+  .product-on-department,
+  .product-on-class,
+  .product-on-color,
+  .product-on-qty,
+  .product-on-isr,
+  .product-on-price,
+  .product-on-eligible,
+  .product-on-pushdata {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .product-on-brand, .product-on-brand-heading,
+  .product-on-qty, .product-on-qty-heading,
+  .product-on-price, .product-on-price-heading,
+  .product-on-isr, .product-on-isr-heading,
+  .product-on-eligible, .product-on-eligible-heading {
+    min-width: 85px;
+    width: 85px;
+  }
+  .product-on-color, .product-on-color-heading {
+    min-width: 100px;
+    width: 100px;
+  }
+  .product-on-class, .product-on-class-heading,
+  .product-on-pushdata, .product-on-pushdata-heading {
+    min-width: 120px;
+    width: 120px;
+  }
+  .product-on-department, .product-on-department-heading,
+  .product-clsvenstyclr, .product-on-clsvenstyclr-heading {
+    min-width: 150px;
+    width: 150px;
+  }
+  .product-on-sale {
+    min-width: 85px;
+    width: 85px;
+  }
+  .product-name, .product-name-heading {
+    min-width: 150px;
+    width: 150px;
+  }
+  .product-on-eligible-heading {
+    margin-left: 170px;
+  }
+  .product-description {
+    min-width: 250px;
+    padding-right: 25px;
+    p {
+      text-align: start;
+      white-space: nowrap;
+      text-overflow: ellipsis;;
+    }
+  }
+  .product-description-heading {
+    margin-left: 150px;
+  }
+}
+.table-heading {
+  padding: 1.2rem 2rem 0 5rem;
+}
+.product-wrapper .edit-icon {
+  font: normal normal normal 14px/1 FontAwesome;
+  font-size: 1.2em;
+  position: absolute;
+  top: 20px;
+  right: 7px;
+}
+.product-wrapper:hover .edit-icon::after {
+  content: "\f044";
+}
+.list-wrapper {
+  position: relative;
+  #loader {
+    position: absolute;
+    top: calc(100vh/3);
+    left: 49%;
+    z-index: 100000;
+  }
+  .Polaris-ResourceItem__Owned {
+    align-self: center;
+  }
+  .Polaris-ResourceList {
+    width: 100%;
+  }
+}
+
+.inventory-sync {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  .upload-file {
+    width: 48%;
+    margin-bottom: 1em;
+  }
+  .sync-widget {
+    width: 100%;
+    min-height: 17em; // remove
+    .sync-widget-content {
+      min-height: 14.25em;
+      position: relative;
+      .loader {
+        position: absolute;
+        top: 33%;
+        left: 45%;
+      }
+    }
+
+    .sync-banner {
+      margin-top: 20px;
+    }
+  }
+}
+
+.upload-content-block {
+  min-height: 14.25em;
+  .upload-info-block {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    height: 100%;
+    align-items: center;
+    .loader {
+      position: absolute;
+      top: 37%;
+      left: 30%;
+      z-index: 99;
+    }
+  }
+  .upload-btn {
+    margin: 20px 0;
+  }
+}
+
+/*Edit product page*/
+.edit-product-top-btns {
+  display: flex;
+  justify-content: space-between;
+}
+
+@media screen and (max-width: 768px){
+  .product-wrapper {
+    .product-on-eligible-heading {
+      margin-left: 130px;
+    }
+    .icons-warning-block {
+      margin-left: 0;
+    }
+  }
+
+  .inventory-sync {
+    flex-direction: column;
+    .sync-widget {
+      margin: 2em 0;
+      width: 100%;
+      .sync-widget-content {
+        min-height: auto;
+      }
+    }
+    .upload-file {
+      width: 100%;
+      margin: 20px 0;
+    }
+  }
+}
+.collection-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2em;
+  .Polaris-Icon {
+    margin: 0 1em 0 0;
+    path {
+      fill: dimgrey;
+    }
+  }
+  .btn-wrapper .Polaris-Button {
+    color: white;
+    margin-left: 0.5em;
+    background: #605ca8;
+  }
+}
+.collection-wrapper {
+  display: flex;
+  .collection-preview-wrapper {
+    flex: 6;
+    margin-right: 2em;
+  }
+  .collection-builder-wrapper {
+    flex: 4;
+  }
+  .collection-builder__actions {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 1em;
+    .Polaris-ButtonGroup__Item:last-child .Polaris-Button {
+      background: #605ca8;
+      color: white;
+    }
+  }
+}
+.collection-builder {
+  padding: 1em 2em;
+  .Polaris-Button {
+    color: white;
+    background: #605ca8;
+  }
+}
+.collection-type,
+.conditions-builder,
+.collection-sorting,
+.collection-description,
+.collection-url {
+  padding-top: 1em;
+  .text-regular {
+    font-weight: 500;
+  }
+}
+.collection-description {
+  width: 99%;
+    & .ck-editor__editable{
+        min-height: 300px;
+    }
+}
+.collection-title {
+  padding-top: 1em;
+}
+.conditions-builder {
+  .manual-products {
+    position: relative;
+    .products-loading-small{
+      position: absolute;
+      top: 48%;
+      left: 48%;
+      z-index: 1000;
+    }
+  }
+  .Polaris-Filters-ConnectedFilterControl__MoreFiltersButtonContainer {
+    display: none;
+  }
+  .Polaris-ResourceItem__Container {
+    padding: 0.5rem 2rem;
+  }
+  .Polaris-Button--plain {
+    background: transparent;
+    color: #006fbb;
+  }
+  .Polaris-TextContainer p {
+    margin: 0;
+  }
+  ul.Polaris-ResourceList {
+    height: 260px;
+    overflow-y: scroll;
+  }
+  .conditions-apply-rules {
+    margin: 1em 0;
+    padding-top: 1em;
+    border-top: 1px solid #ccc;
+  }
+}
+.products-loading {
+  position: fixed;
+  top: 48%;
+  left: 49%;
+  z-index: 999;
+}
+.collection-products {
+  position: relative;
+  padding: 1em;
+  .cp-heading {
+    display: flex;
+    justify-content: space-between;
+  }
+  .cp-refresh, .cp-apply-order {
+    cursor: pointer;
+    span:first-child {
+      font-weight: 500;
+    }
+    display: flex;
+    justify-content: space-between;
+    .Polaris-Icon {
+      height: 1em;
+      margin-left: 0.3em;
+      path {
+        fill: dimgrey;
+      }
+    }
+  }
+  .cp-apply-order {
+    margin-right: 1em;
+  }
+  .collection-products-list-dropable {
+    .custom-container {
+      touch-action: none;
+      width: 100%;
+      margin: 0 auto;
+    }
+  }
+  .collection-products-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 1em;
+    .Polaris-Banner--withinContentContainer {
+      grid-column-start: 1;
+      grid-column-end: 4;
+    }
+  }
+  .collection-products-list > div > div > div {
+    flex: 1;
+  }
+}
+
+.product-card-wrapper {
+  z-index: 0; position: absolute; width: 290px; opacity: 1; height: 260px; box-sizing: border-box; transform: translate3d(0px, 0px, 0px) scale(1);
+}
+.product-card {
+  margin: 1em;
+  min-width: 120px;
+  max-width: 100%;
+  .product-img-wrapper {
+    position: relative;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #ccc;
+    .draggable-block {
+      height: 100%;
+      width: 100%;
+      opacity: 0;
+      position: absolute;
+    }
+    img {
+      display: block;
+      margin: 0 auto;
+      max-height: 100%;
+      max-width: 100%;
+    }
+
+  }
+  .product-info-wrapper {
+    h4 {
+      margin: 5px 0;
+    }
+    p {
+      margin: 0;
+    }
+  }
+}
+
+.automated-builder {
+  .actions-wrapper {
+    border-top: 1px solid #ccc;
+    margin-top: 1em;
+    padding-top: 1em;
+    .Polaris-Button:first-child {
+      margin-right: 1em;
+    }
+    .Polaris-Button {
+      background: transparent;
+      color: #212b36;
+    }
+  }
+  .Polaris-Icon {
+    margin: auto 0;
+    path {
+      fill: dimgrey;
+    }
+  }
+}
+
+.group-wrapper {
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  padding-left: 3em;
+  .group-actions-wrapper {
+    margin: 0 0 1em 0;
+    padding-top: 1em;
+    .Polaris-Button:first-child {
+      margin-right: 1em;
+    }
+    .Polaris-Button {
+      background: transparent;
+      color: #212b36;
+    }
+  }
+  .group-title {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+.automated-row-wrapper {
+  margin: 0.5em 0;
+  display: flex;
+  justify-content: space-between;
+}
+.automated-row-wrapper > div {
+  width: 30%;
+}
+
+.heading-actions {
+  align-self: flex-end;
+}
+
+@media screen and (max-width: 968px) {
+  .collection-preview-wrapper,
+  .collection-builder-wrapper {
+    flex: 1;
+  }
+  .collection-products .collection-products-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .heading-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    span button {
+      margin-top: 0.5em;
+    }
+  }
+  .custom-container {
+    width: 350px;
+    margin: 0 auto;
+  }
+  .collection-products {
+    .collection-products-list {
+      justify-content: center;
+    }
+  }
+  .collection-wrapper {
+    display: flex;
+    flex-direction: column-reverse;
+    .collection-preview-wrapper {
+      margin-right: 0;
+      margin-top: 1.5em;
+    }
+  }
+}
+
+.pagination-wrapper {
+  display: flex;
+  justify-content: flex-end;
+
+  .Polaris-Pagination__PreviousButton,
+  .Polaris-Pagination__NextButton {
+    width: 64px;
+    height: 40px;
+    border-radius: 8px;
+    margin-right: 10px;
+  }
+  .Polaris-Pagination__NextButton {
+    background: #222d52;
+    border-color: #222d52;
+    box-shadow: none;
+  }
+  .Polaris-Pagination__Button:disabled {
+    cursor: not-allowed;
+  }
+}
+.pagination-margin {
+  margin: 1em;
+}
+
+/* Customers pages */
+.customers-list {
+  .Polaris-Filters-ConnectedFilterControl__MoreFiltersButtonContainer {
+    display: none;
+  }
+  .row-customer {
+    display: flex;
+    justify-content: space-between;
+    .customer-name {
+      flex: 1;
+      a {
+        font-size: 1em;
+        font-weight: 500;
+      }
+    }
+    .customer-email,
+    .customer-phone {
+      display: flex;
+      flex: 1;
+      font-weight: 500;
+    }
+    .customer-phone {
+      justify-content: flex-end;
+    }
+  }
+  .create-customer-btn {
+    padding: 1em 1em 0 0;
+    display: flex;
+    justify-content: flex-end;
+    .Polaris-Button {
+      background: #222d52;
+      border-color: #222d52;
+      box-shadow: none;
+      color: white;
+    }
+  }
+}
+
+.create-customer, .customers-list, .customer-details {
+  .custom-loader {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    z-index: 1000;
+  }
+}
+
+.customer-details {
+  span {
+    font-weight: 500;
+  }
+  .Polaris-TextStyle--variationStrong {
+    font-weight: 600;
+  }
+  display: flex;
+  justify-content: space-between;
+  .overview-block {
+    flex: 1;
+    margin-right: 25px;
+  }
+  .details-block {
+    flex: 2;
+  }
+  .details-actions {
+    text-align: right;
+    margin-top: 2em;
+    .Polaris-Button {
+      background: #222d52;
+      border-color: #222d52;
+      box-shadow: none;
+      color: white;
+    }
+  }
+  .shipping-address-heading {
+    display: flex;
+    justify-content: space-between;
+  }
+  .section-wrapper {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    .wrapper-2-col {
+      display:flex;
+      width: 100%;
+      span {
+        flex: 1;
+      }
+    }
+    .address-wrapper {
+      width: 100%;
+      border-bottom: 1px solid #ccc;
+      margin-bottom: 1em;
+      padding-bottom: 0.5em;
+      display: flex;
+      .address {
+        flex: 1;
+      }
+    }
+  }
+
+  .customer-location {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .customer-notes {
+    margin-top: 10px;
+    .Polaris-TextField__Input {
+      max-height: 120px;
+    }
+  }
+  .orders-info {
+    margin-top: 20px;
+    display: flex;
+    div {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .last-order>span:first-child {
+      color: #006fbb;
+      font-weight: 500;
+    }
+  }
+  .customer-rewards {
+    display: flex;
+    div {
+      flex: 1;
+      display: flex;
+    }
+    .available-points,
+    .pending-points {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .points-actions {
+      justify-content: flex-end;
+      div {
+        display: flex;
+        justify-content: space-between;
+        padding: 0 0 0 60px;
+      }
+    }
+  }
+  .reward-wrapper {
+    display: flex;
+    justify-content: space-between;
+    span:first-child {
+      flex: 3;
+      color: #006fbb;
+      font-weight: 400;
+    }
+    span:nth-child(2),
+    span:last-child {
+      flex: 1;
+    }
+    span:last-child {
+      display: flex;
+      justify-content: flex-end;
+    }
+  }
+  .empty-history {
+    padding: 20px 30px;
+  }
+  .order-row {
+    display: flex;
+  }
+  .order-row>div {
+    flex: 1;
+  }
+  .order-name {
+    color: #006fbb;
+    font-weight: 400;
+  }
+  .order-source {
+    color: #333;
+    font-weight: 500;
+  }
+  .order-date {
+    color: #666;
+    font-weight: 500;
+    text-align: right;
+  }
+  .order-general-info div {
+    display: flex;
+    justify-content: space-between;
+    .order-status-wrapper {
+      display: block;
+      width: 100%;
+      span {
+        display: inline-block;
+        padding: 0 15px;
+        border: 1px solid green;
+        text-align: center;
+        margin-right: 15px;
+        border-radius: 2px;
+        color: green;
+        text-transform: capitalize;
+        font-weight: 600;
+      }
+      span::before {
+          content: '•';
+          margin-right: 5px;
+      }
+    }
+  }
+  .order-line-items-wrapper {
+    .order-line-item {
+      display: flex;
+      padding-top: 1em;
+      padding-bottom: 1em;
+      border-bottom: 1px solid #e1d3d3;
+      h5 {
+        color: #006fbb;
+      }
+      .line-item-info {
+        flex: 1;
+        .line-item-price {
+          display: flex;
+          justify-content: space-between;
+          .line-item-old-price {
+            color: #006fbb;
+            text-decoration: line-through;
+          }
+        }
+        .line-item-data {
+          display: flex;
+          justify-content: space-between;
+        }
+      }
+      .line-item-prop {
+        display: flex;
+        justify-content: space-between;
+      }
+    }
+    .line-item-img-wrapper {
+      height: 75px;
+      margin-right: 4em;
+      img {
+        max-height: 100%;
+      }
+    }
+  }
+  .shipping-line {
+    flex: 3;
+    display: flex;
+    justify-content: space-around;
+  }
+  .text-crossed {
+    text-decoration: line-through;
+    color: #006fbb;
+  }
+  .order-info-row {
+    display: flex;
+  }
+  .order-info-row span:first-child {
+    flex: 1;
+  }
+  .order-info-row span:last-child {
+    flex: 1;
+    text-align: right;
+  }
+  .order-subtotal {
+    span:nth-child(2) {
+      flex: 2;
+    }
+  }
+  .order-total {
+    padding: 1em 0;
+    span {
+      font-weight: 600;
+    }
+  }
+}
+.customer-create-btn-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  .Polaris-Button--primary {
+    background: #222d52;
+    border-color: #222d52;
+    box-shadow: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .customer-details {
+    display: block;
+  }
+  .customer-details .overview-block {
+    margin-right: 0;
+    margin-bottom: 1.5em;
+  }
+}
+
+.vendors__table {
+  position: relative;
+}
+
+.vendors__loader {
+  position: fixed;
+  z-index: 11;
+  top: 42%;
+  left: 48.5%;
+}
+
+.item__row {
+  display: flex;
+}
+.item__row div {
+  flex-grow: 1;
+  flex-basis: 0;
+}
+
+.addon-groups {
+  .addon-groups__controls {
+    padding-bottom: 1em;
+  }
+}
+
+.create-addon-group {
+  display: flex;
+  padding: 1em;
+  & > div:not(:last-child) {
+    margin-right: 1em;
+  }
+  div {
+    flex: 1;
+  }
+}
+
+.addon-group__items {
+  .Polaris-DataTable__Cell--verticalAlignTop {
+    vertical-align: middle;
+  }
+  .Polaris-ResourceItem__Container {
+    display: flex;
+    align-items: center;
+  }
+  .item__row div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+.subscription-details {
+  padding: 1em 2em;
+  .subscription-details-title {
+    margin-bottom: 2.5rem;
+  }
+  .subscription-field {
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+    span {
+      display: block;
+      margin-top: 0.8rem;
+    }
+  }
+}
+.subscription-field {
+  .Polaris-Label__Text {
+    font-size: 1.5rem;
+  }
+}
+.subscription-builder-wrapper {
+  .subscription-field {
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+  }
+}
+.subscription-field.sub-inline {
+  display: flex;
+  justify-content: space-between;
+}
+.subscription-field-value {
+  min-width: 65%;
+}
+.subscription-separated-value {
+  display: flex;
+  width: 65%;
+  .value-part {
+    width: 40%;
+  }
+  .postfix-part {
+    margin-top: 5px;
+    margin-left: 10px;
+  }
+}
+.image-download-area {
+  width: 100%;
+  height: 100px;
+}
+.dropzone-label {
+  padding: 0 5px;
+  text-align: center;
+  margin: 20px 0;
+}
+.subscription-images-wrapper {
+  padding: 20px;
+  .upload-content-block, .Polaris-DropZone--sizeLarge, .Polaris-DropZone--sizeExtraLarge {
+    min-height: 100px;
+  }
+  .loader {
+    position: absolute;
+    top: 20px;
+    left: calc(50% - 22px);
+  }
+}
+.subscription-images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  .image {
+    width: 160px;
+    height: 160px;
+    position: relative;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    float: left;
+  }
+  .image img {
+    max-height: 100%;
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+  }
+  .bg-img-hover {
+    position: absolute;
+    height: calc(100% - 20px);
+    width: calc(100% - 20px);
+  }
+  .bg-img-hover:hover .remove-image {
+    display: block;
+  }
+  .remove-image {
+    display: none;
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+  }
+  .product-image-hover {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+  }
+  .image:hover .bg-img-hover {
+    box-shadow: inset 0 0 0 1000px rgba(223, 227, 232, .4);
+  }
+}
+
+.subscription-wrapper .custom-loader {
+  position: fixed;
+  top: 50vh;
+  left: 50vw;
+  z-index: 999;
+}
+
+.subscription-products {
+  padding: 20px;
+  ul {
+    margin-bottom: 20px;
+  }
+  .remove-product {
+    display: none;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    cursor: pointer;
+  }
+  .product-wrapper:hover .remove-product {
+    display: block;
+  }
+  .product-list {
+    position: relative;
+    min-height: 80px;
+  }
+  .product-loader {
+    z-index: 1000;
+    position: absolute;
+    left: 50%;
+    top: 30px;
+  }
+}
+.subscription-header,
+.subscription-bottom-save {
+  margin-bottom: 15px;
+  button,
+  button:hover
+  {
+    background: #605ca8;
+    color: white;
+  }
+}
+
+.back-to-link {
+  margin-bottom: 1em;
+}
+
+.subscription-bottom-save {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.subscription-header  {
+  .collection-builder__actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+  .Polaris-Icon {
+    margin-right: 1em;
+    svg {
+      fill: #696969;
+    }
+  }
+}
+
+.subscription-bottom-save {
+  margin-top: 15px;
+}
+
+.system-selection-wrapper {
+  display: flex;
+  justify-content: space-between;
+  .Polaris-Select {
+    width: 150px;
+  }
+  .subscription-field-value {
+    min-width: inherit;
+  }
+  div[role="combobox"] {
+    width: calc(90% - 200px);
+  }
+}
+
+.contracts-section {
+  margin: 20px 0;
+  div {
+    margin: 5px 0;
+  }
+}
+
+#contracts-page.customer-details .details-block {
+  flex: 3;
+}
+
+.contract-list-wrapper {
+  margin: 30px auto;
+  .customer-details .order-row > div,
+  .contract-list-headers div
+  {
+    padding-right: 5px;
+  }
+}
+
+.contract-list-headers {
+  display: flex;
+  padding: 1.2rem 2rem;
+  div {
+    display: flex;
+    flex: 1;
+    font-weight: 600;
+  }
+}
+
+.contract-header-line {
+  font-weight: 600;
+  display: flex;
+  .contract-header, .contract-actions {
+    width: 50%;
+  }
+  .contract-actions {
+    display: flex;
+    justify-content: space-around;
+    span {
+      text-decoration: underline;
+      cursor: pointer;
+      font-weight: 500;
+    }
+  }
+}
+
+.contract-content .contract-first-col {
+  width: 35%;
+  border-right: 1px solid black;
+  span {
+    max-width: 150px;
+  }
+  span:last-child {
+    text-align: right;
+  }
+  p {
+    display: flex;
+    justify-content: space-between;
+    padding-right: 10px;
+  }
+}
+
+.contract-content {
+  display: flex;
+}
+
+.contract-second-col {
+  width: 65%;
+  padding: 0 0 0 20px;
+  table {
+    width: 100%;
+    td {
+      padding-bottom: 10px;
+      padding-right: 5px;
+      color: #333;
+      vertical-align: top;
+      p {
+        margin: 0 0 2px;
+        font-weight: 300;
+      }
+    }
+    th {
+      font-weight: 500;
+      padding-bottom: 15px;
+    }
+  }
+}
+
+.inactive-contracts .Polaris-Card {
+  background-color: #e6e6e6;
+}
+
+@media screen and (max-width: 1000px){
+  .system-selection-wrapper div[role="combobox"] {
+    width: calc(100% - 200px);
+  }
+}
+
+@media screen and (max-width: 550px){
+  .system-selection-wrapper {
+    flex-direction: column;
+    .Polaris-Select {
+      width: 90%;
+      margin: 0 auto;
+    }
+    div[role="combobox"] {
+      width: 90%;
+      margin: 10px auto;
+    }
+  }
+}
+
+@media screen and (min-width: 1250px){
+  .subscription-products .collection-products-list {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
+.customers-merging {
+  .table-wrapper {
+    margin-top: 2em;
+  }
+  .table-result {
+    width: 85%;
+  }
+  .customer-row > td {
+    font-weight: 500;
+  }
+  .customer-wrapper {
+    display: flex;
+    align-items: end;
+  }
+  .search-block {
+    display: flex;
+    flex: 1;
+    padding-right: 1em;
+    .search-input {
+      flex: 1;
+      &:first-child {
+        padding-right: 1em;
+      }
+    }
+  }
+  .search-btn {
+    margin-top: 1.9em;
+  }
+  .merge-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 3em;
+  }
+}
+
+.reviews {
+  .Polaris-Filters-ConnectedFilterControl__MoreFiltersButtonContainer {
+    display: none;
+  }
+  .review-row {
+    display: grid;
+    grid-template-columns: 1fr 6fr 1fr 1fr;
+  }
+  .review-row__rating {
+    display: flex;
+    .star-filled svg {
+      fill: #605ca8;
+    }
+    .star-empty svg {
+      fill: lightgrey;
+    }
+  }
+  .review-row__body {
+    padding-right: 1em;
+    & > p {
+      margin: 0;
+    }
+  }
+  .product-reviews-stats {
+    padding: 1em 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    & > div {
+      align-self: center;
+      justify-self: center;
+    }
+    .stats-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      & span:first-child {
+        font-size: 2.5em;
+        font-weight: 500;
+      }
+    }
+
+  }
+}
+
+.bulk-action-wrapper {
+  margin: 0;
+}
+
+.rating-wrapper {
+  display: flex;
+  .star-filled svg {
+    fill: #605ca8;
+  }
+  .star-empty svg {
+    fill: lightgrey;
+  }
+}
+
+.review-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1.5em;
+}
+
+.reply-actions-wrapper {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.avg-rating-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  & > span {
+    display: flex;
+    font-size: 1.5em;
+    svg {
+      fill: #605ca8;
+    }
+  }
+}
+
+.avg-rating {
+  display: flex;
+  & > span:first-child {
+    margin-right: 0.1em;
+  }
+  svg {
+    transform: scale(1.5);
+    fill: #605ca8;
+  }
+}
+
+tbody td {
+    font-family: system-ui, serif;
+    font-weight: 400;
+}
+
+div.form-group > .form-control,
+li.dropdown a{
+    font: 1em "Fira Sans", sans-serif;
+}
+
+ul.sidebar-menu li a{
+    font: 1em Arial, sans-serif;
+}
+
+.calendar-filter {
+  display: flex;
+  margin-bottom: 20px;
+  justify-content: flex-end;
+
+  button.Polaris-Button {
+    min-width: 100px;
+  }
+
+  .Polaris-Connected {
+    max-width: 200px;
+  }
+
+  @media screen and (max-width: 450px) {
+    div:first-child {
+      margin-right: 0!important;
+    }
+    flex-direction: column;
+    .Polaris-Labelled__LabelWrapper {
+      margin-top: 10px;
+    }
+    .Polaris-Connected {
+      max-width: 100% !important;
+    }
+    .Polaris-Button--outline {
+      margin-left: 0 !important;
+    }
+  }
+}
+
+.rbc-calendar {
+  .rbc-month-row {
+    background-color: #fff;
+  }
+
+  .rbc-header {
+    background-color: #fff;
+  }
+
+  .rbc-row {
+    .header-cell-calendar {
+      margin: 10px;
+      font-weight: 400;
+    }
+    .rbc-event-content {
+      overflow: visible;
+      white-space: normal;
+    }
+  }
+
+  .header-cell-calendar {
+    display: flex;
+    justify-content: space-between;
+    
+    @media screen and (max-width: 1250px) {
+      flex-direction: column-reverse;
+    }
+
+    .sales-last-year, .sales-this-year {
+      display: flex;
+      font-size: 14px;
+      span {
+        text-align: start;
+      }
+    }
+  }
+}
+
+.rbc-month-row {
+  overflow: visible;
+}
+
+.rbc-day-slot .rbc-background-event, .rbc-event {
+  height: 100%;
+}
+
+.rbc-btn-group {
+  margin-top: 15px;
+}
+
+.calendar-filter > div:first-child {
+  margin-right: 10px;
+}
+
+.calendar-filter > .Polaris-Button--outline {
+  margin-top: 28px;
+  margin-left: 10px;
+}
+
+span.eventTitle {
+  font-size: 12px;
+}
+
+span.dailyEventTitle {
+  font-size: 15px;
+}
+
+.dailyHourText > span {
+  display: none;
+}
+
+.calendarWrapper > div:last-child {
+  background-color: white;
+}
+
+.dayEvent {
+  width: 100% !important;
+  left: 0 !important;
+}
+
+.Polaris-Modal-Dialog__Container .Polaris-Stack__Item .Polaris-ButtonGroup__Item:first-child {
+    position: absolute;
+    left: 10px;
+}
+
+.product-reviews-stats {
+  display: flex;
+  justify-content: space-between;
+  div.review-stats-element {
+    display: flex; flex-direction: column; align-items: center;
+  }
+  span.review-stats-info {
+    font-size: 2.5em;
+    font-weight: 500;
+  }
+}
+
+.filtering  .rbc-time-view, .filtering .rbc-month-view {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+///////////// preloader ////////////
+
+.preloader-4 {
+  position: absolute;
+  display: grid;
+  grid-template-columns: 33% 33% 33%;
+  grid-gap: 2px;
+  width: 100px;
+  height: 100px;
+  margin: 30px auto;
+  top: 300px;
+  left: 50%;
+}
+.preloader-4 > div {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #337AB7;
+  transform: scale(0);
+  transform-origin: center center;
+  animation: preloader-4-anim 2s infinite linear;
+}
+.preloader-4 > div:nth-of-type(1),
+.preloader-4 > div:nth-of-type(5),
+.preloader-4 > div:nth-of-type(9) {
+  animation-delay: 0.4s;
+}
+.preloader-4 > div:nth-of-type(4),
+.preloader-4 > div:nth-of-type(8) {
+  animation-delay: 0.2s;
+}
+.preloader-4 > div:nth-of-type(2),
+.preloader-4 > div:nth-of-type(6) {
+  animation-delay: 0.6s;
+}
+.preloader-4 > div:nth-of-type(3) {
+  animation-delay: 0.8s;
+}
+@keyframes preloader-4-anim {
+  0% {
+    transform: scale(0);
+  }
+  40% {
+    transform: scale(1);
+  }
+  80% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(0);
+  }
+}
+
+///////// end preloader ////////////
+
+///////// bulk-tags style /////////
+
+#bulk-tags-products-with-tag {
+  .bulk-product-text {
+    font-weight: 700;
+    font-size: 26px;
+  }
+
+  #bulk-tag-products-list {
+    ul {
+      display: grid;
+      grid-template-columns: 19% 19% 19% 19% 19%;
+
+      .Polaris-ResourceItem__Owned {
+        position: absolute;
+        margin-left: -7px;
+        margin-top: -1px;
+      }
+
+      .Polaris-Thumbnail--sizeMedium {
+        margin-left: 18px;
+      }
+
+      li .Polaris-ResourceItem__Container {
+        display: flex;
+        flex-direction: column;
+      }
+    }
+
+    .Polaris-ResourceItem__Owned {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .bulk-tag-product-image .Polaris-Thumbnail--sizeMedium {
+      width: 14rem;
+    }
+
+    .product-name {
+      font-weight: 500;
+    }
+
+    .product-price {
+      font-weight: 400;
+      font-size: 14px;
+    }
+
+    .current-price {
+      color: #951b1b;
+    }
+
+    .bulk-tag-product-image {
+      border: none !important;
+    }
+
+    .text-empty-products {
+      display: flex;
+      justify-content: center;
+      font-weight: 700;
+      color: #878787;
+    }
+  }
+
+  .btn-add-new-tag {
+    border: 1px solid #c4cdd5;
+    color: #525658;
+    font-weight: 500;
+    background-color: white;
+    border-radius: 3px;
+    margin-bottom: 13px;
+  }
+
+  .select-and-add-tag {
+    display: flex;
+    span {
+      margin: 4px 10px;
+    }
+  }
+}
+
+.tag-group-select {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+
+  button {
+    border: none;
+  }
+
+  div[class=""] {
+    display: flex;
+  }
+  .Polaris-Select {
+    width: 280px;
+    margin-left: 55px;
+  }
+}
+
+.tag-group-name {
+  margin-bottom: 10px;
+  div[class=""] {
+    display: flex;
+  }
+  .Polaris-TextField {
+    margin-left: 98px;
+    width: 280px;
+  }
+}
+
+.tag-group-url {
+  div[class=""] {
+    display: flex;
+  }
+  .Polaris-TextField {
+    margin-left: 117px;
+    width: 280px;
+  }
+}
+
+#new-tag-group-name {
+  justify-content: space-between;
+  display: none;
+  margin-bottom: 10px;
+
+  div[class=""] {
+    display: flex;
+  }
+
+  .Polaris-TextField {
+    margin-left: 60px;
+    width: 280px;
+  }
+
+  button {
+    color: white;
+    background: linear-gradient(to bottom, #3f4eae, #3f4eae);
+  }
+
+  button:hover {
+    background: linear-gradient(to bottom, #5c6ac4, #4959bd);
+  }
+}
+
+#bulk-tag-search div[class=""] {
+  display: flex;
+  .Polaris-Labelled__LabelWrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-right: 10px;
+  }
+}
+
+#product-filter {
+  display: flex;
+
+  .text-filter {
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+  }
+
+  div[class=""] {
+    margin-left: 10px;
+  }
+}
+
+#products-list-tags {
+  display: flex;
+  .Polaris-Card {
+    margin-right: 10px;
+    margin-top: 0;
+  }
+}
+
+/////// end bulk-tags style ///////
+
+.edit-product {
+  .array-container {
+    overflow: auto;
+  }
+}
